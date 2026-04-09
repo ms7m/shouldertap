@@ -1,0 +1,19 @@
+{
+  "": {
+    "swift-dependencies": "/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyHeadphones.build/master.swiftdeps"
+  },
+  "/Users/mustafa/Development/shouldertap/SonyANCControl/Sources/SonyHeadphones/BluetoothManager.swift": {
+    "dependencies": "/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyHeadphones.build/BluetoothManager.d",
+    "object": "/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyHeadphones.build/BluetoothManager.swift.o",
+    "swiftmodule": "/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyHeadphones.build/BluetoothManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyHeadphones.build/BluetoothManager.swiftdeps",
+    "diagnostics": "/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyHeadphones.build/BluetoothManager.dia"
+  },
+  "/Users/mustafa/Development/shouldertap/SonyANCControl/Sources/SonyHeadphones/SonyProtocol.swift": {
+    "dependencies": "/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyHeadphones.build/SonyProtocol.d",
+    "object": "/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyHeadphones.build/SonyProtocol.swift.o",
+    "swiftmodule": "/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyHeadphones.build/SonyProtocol~partial.swiftmodule",
+    "swift-dependencies": "/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyHeadphones.build/SonyProtocol.swiftdeps",
+    "diagnostics": "/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyHeadphones.build/SonyProtocol.dia"
+  }
+}

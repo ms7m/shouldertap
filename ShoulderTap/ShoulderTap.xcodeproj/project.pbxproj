@@ -1,0 +1,389 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA000001 /* ShoulderTapApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100001 /* ShoulderTapApp.swift */; };
+		AA000002 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100002 /* AppDelegate.swift */; };
+		AA000003 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100003 /* AppState.swift */; };
+		AA000004 /* SettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100004 /* SettingsStore.swift */; };
+		AA000005 /* MicMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100005 /* MicMonitor.swift */; };
+		AA000006 /* ScreenLockMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100006 /* ScreenLockMonitor.swift */; };
+		AA000007 /* HeadphonesService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100007 /* HeadphonesService.swift */; };
+		AA000008 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100008 /* NotificationService.swift */; };
+		AA000009 /* MainWindowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100009 /* MainWindowView.swift */; };
+		AA000010 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100010 /* SettingsView.swift */; };
+		AA000011 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA100011 /* Assets.xcassets */; };
+		AA000015 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = AA100015 /* AppIcon.icon */; };
+		AA000012 /* SonyHeadphones in Frameworks */ = {isa = PBXBuildFile; productRef = AA200012 /* SonyHeadphones */; };
+		AA000025 /* CreateML.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AA100025 /* CreateML.framework */; };
+		AA000016 /* WakeWordEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100016 /* WakeWordEngine.swift */; };
+		AA000017 /* WakeWordSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100017 /* WakeWordSettings.swift */; };
+		AA000018 /* WakeWordSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100018 /* WakeWordSetupView.swift */; };
+		AA000019 /* ClipRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100019 /* ClipRecorder.swift */; };
+		AA000026 /* SpeakerNoisePlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100026 /* SpeakerNoisePlayer.swift */; };
+		AA000027 /* NoiseAssets in Resources */ = {isa = PBXBuildFile; fileRef = AA100027 /* NoiseAssets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AA100001 /* ShoulderTapApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShoulderTapApp.swift; sourceTree = "<group>"; };
+		AA100002 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		AA100003 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		AA100004 /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStore.swift; sourceTree = "<group>"; };
+		AA100005 /* MicMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MicMonitor.swift; sourceTree = "<group>"; };
+		AA100006 /* ScreenLockMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenLockMonitor.swift; sourceTree = "<group>"; };
+		AA100007 /* HeadphonesService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeadphonesService.swift; sourceTree = "<group>"; };
+		AA100008 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		AA100009 /* MainWindowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainWindowView.swift; sourceTree = "<group>"; };
+		AA100010 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		AA100011 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA100012 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA100013 /* ShoulderTap.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ShoulderTap.entitlements; sourceTree = "<group>"; };
+		AA100015 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder; path = AppIcon.icon; sourceTree = "<group>"; };
+		AA100016 /* WakeWordEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WakeWordEngine.swift; sourceTree = "<group>"; };
+		AA100017 /* WakeWordSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WakeWordSettings.swift; sourceTree = "<group>"; };
+		AA100018 /* WakeWordSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WakeWordSetupView.swift; sourceTree = "<group>"; };
+		AA100019 /* ClipRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipRecorder.swift; sourceTree = "<group>"; };
+		AA100025 /* CreateML.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CreateML.framework; path = System/Library/Frameworks/CreateML.framework; sourceTree = SDKROOT; };
+		AA100026 /* SpeakerNoisePlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeakerNoisePlayer.swift; sourceTree = "<group>"; };
+		AA100027 /* NoiseAssets */ = {isa = PBXFileReference; lastKnownFileType = folder; path = NoiseAssets; sourceTree = "<group>"; };
+		AA100014 /* ShoulderTap.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ShoulderTap.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA300001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000012 /* SonyHeadphones in Frameworks */,
+				AA000025 /* CreateML.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA400001 /* ShoulderTap */ = {
+			isa = PBXGroup;
+			children = (
+				AA500001 /* ShoulderTap */,
+				AA500002 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA500001 /* ShoulderTap */ = {
+			isa = PBXGroup;
+			children = (
+				AA100001 /* ShoulderTapApp.swift */,
+				AA100002 /* AppDelegate.swift */,
+				AA100003 /* AppState.swift */,
+				AA100004 /* SettingsStore.swift */,
+				AA100005 /* MicMonitor.swift */,
+				AA100006 /* ScreenLockMonitor.swift */,
+				AA100007 /* HeadphonesService.swift */,
+				AA100008 /* NotificationService.swift */,
+				AA100009 /* MainWindowView.swift */,
+				AA100010 /* SettingsView.swift */,
+				AA100011 /* Assets.xcassets */,
+				AA100012 /* Info.plist */,
+				AA100013 /* ShoulderTap.entitlements */,
+			AA100015 /* AppIcon.icon */,
+			AA100016 /* WakeWordEngine.swift */,
+			AA100017 /* WakeWordSettings.swift */,
+			AA100018 /* WakeWordSetupView.swift */,
+			AA100019 /* ClipRecorder.swift */,
+			AA100026 /* SpeakerNoisePlayer.swift */,
+			AA100027 /* NoiseAssets */,
+			AA100025 /* CreateML.framework */,
+			);
+			path = ShoulderTap;
+			sourceTree = "<group>";
+		};
+		AA500002 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA100014 /* ShoulderTap.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA600001 /* ShoulderTap */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA700001 /* Build configuration list for PBXNativeTarget "ShoulderTap" */;
+			buildPhases = (
+				AA800001 /* Sources */,
+				AA300001 /* Frameworks */,
+				AA800002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ShoulderTap;
+			packageProductDependencies = (
+				AA200012 /* SonyHeadphones */,
+			);
+			productName = ShoulderTap;
+			productReference = AA100014 /* ShoulderTap.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA900001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					AA600001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = AA700002 /* Build configuration list for PBXProject "ShoulderTap" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AA400001;
+			packageReferences = (
+				AAREF001 /* XCRemoteSwiftPackageReference "SonyANCControl" */,
+			);
+			productRefGroup = AA500002 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA600001 /* ShoulderTap */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA800002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000011 /* Assets.xcassets in Resources */,
+				AA000015 /* AppIcon.icon in Resources */,
+				AA000027 /* NoiseAssets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA800001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000001 /* ShoulderTapApp.swift in Sources */,
+				AA000002 /* AppDelegate.swift in Sources */,
+				AA000003 /* AppState.swift in Sources */,
+				AA000004 /* SettingsStore.swift in Sources */,
+				AA000005 /* MicMonitor.swift in Sources */,
+				AA000006 /* ScreenLockMonitor.swift in Sources */,
+				AA000007 /* HeadphonesService.swift in Sources */,
+				AA000008 /* NotificationService.swift in Sources */,
+				AA000009 /* MainWindowView.swift in Sources */,
+				AA000010 /* SettingsView.swift in Sources */,
+				AA000016 /* WakeWordEngine.swift in Sources */,
+				AA000017 /* WakeWordSettings.swift in Sources */,
+				AA000018 /* WakeWordSetupView.swift in Sources */,
+				AA000019 /* ClipRecorder.swift in Sources */,
+				AA000026 /* SpeakerNoisePlayer.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AABLD001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = "";
+				APP_ICON_SOURCE = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_ENTITLEMENTS = ShoulderTap/ShoulderTap.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = ShoulderTap/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.shouldertap.app";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				CODE_SIGNING_REQUIRED = YES;
+				ENABLE_APP_SANDBOX = NO;
+			};
+			name = Debug;
+		};
+		AABLD002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = "";
+				APP_ICON_SOURCE = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_ENTITLEMENTS = ShoulderTap/ShoulderTap.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				INFOPLIST_FILE = ShoulderTap/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.shouldertap.app";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				CODE_SIGNING_REQUIRED = YES;
+				ENABLE_APP_SANDBOX = NO;
+			};
+			name = Release;
+		};
+		AABLD003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		AABLD004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA700001 /* Build configuration list for PBXNativeTarget "ShoulderTap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AABLD001 /* Debug */,
+				AABLD002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA700002 /* Build configuration list for PBXProject "ShoulderTap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AABLD003 /* Debug */,
+				AABLD004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		AAREF001 /* XCLocalSwiftPackageReference "SonyANCControl" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../SonyANCControl;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+
+/* Begin XCSwiftPackageProductDependency section */
+		AA200012 /* SonyHeadphones */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AAREF001 /* XCLocalSwiftPackageReference "SonyANCControl" */;
+			productName = SonyHeadphones;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+	};
+	rootObject = AA900001 /* Project object */;
+}

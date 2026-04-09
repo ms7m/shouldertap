@@ -1,0 +1,3 @@
+module SonyHeadphones {
+    header "/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyHeadphones.build/include/SonyHeadphones-Swift.h"
+}

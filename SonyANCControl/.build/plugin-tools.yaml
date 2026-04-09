@@ -1,0 +1,103 @@
+client:
+  name: basic
+  file-system: device-agnostic
+tools: {}
+targets:
+  "PackageStructure": ["<PackageStructure>"]
+  "SonyANCControl-arm64-apple-macosx26.0-debug.exe": ["<SonyANCControl-arm64-apple-macosx26.0-debug.exe>"]
+  "SonyANCControl-arm64-apple-macosx26.0-debug.module": ["<SonyANCControl-arm64-apple-macosx26.0-debug.module>"]
+  "SonyHeadphones-arm64-apple-macosx26.0-debug.module": ["<SonyHeadphones-arm64-apple-macosx26.0-debug.module>"]
+  "main": ["<SonyANCControl-arm64-apple-macosx26.0-debug.exe>","<SonyANCControl-arm64-apple-macosx26.0-debug.module>","<SonyHeadphones-arm64-apple-macosx26.0-debug.module>"]
+  "test": ["<SonyANCControl-arm64-apple-macosx26.0-debug.exe>","<SonyANCControl-arm64-apple-macosx26.0-debug.module>","<SonyHeadphones-arm64-apple-macosx26.0-debug.module>"]
+default: "main"
+nodes:
+  "/Users/mustafa/Development/shouldertap/SonyANCControl/Sources/SonyANCControl/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+  "/Users/mustafa/Development/shouldertap/SonyANCControl/Sources/SonyHeadphones/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+  "/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl":
+    is-mutated: true
+commands:
+  "/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl-entitlement.plist":
+    tool: write-auxiliary-file
+    inputs: ["<entitlement-plist>","<com.apple.security.get-task-allow>"]
+    outputs: ["/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl-entitlement.plist"]
+    description: "Write auxiliary file /Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl-entitlement.plist"
+
+  "/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/mustafa/Development/shouldertap/SonyANCControl/Sources/SonyANCControl/main.swift"]
+    outputs: ["/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl.build/sources"]
+    description: "Write auxiliary file /Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl.build/sources"
+
+  "/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl.product/Objects.LinkFileList":
+    tool: write-auxiliary-file
+    inputs: ["<link-file-list>","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl.build/main.swift.o","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyHeadphones.build/BluetoothManager.swift.o","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyHeadphones.build/SonyProtocol.swift.o"]
+    outputs: ["/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl.product/Objects.LinkFileList"]
+    description: "Write auxiliary file /Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl.product/Objects.LinkFileList"
+
+  "/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyHeadphones.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/mustafa/Development/shouldertap/SonyANCControl/Sources/SonyHeadphones/BluetoothManager.swift","/Users/mustafa/Development/shouldertap/SonyANCControl/Sources/SonyHeadphones/SonyProtocol.swift"]
+    outputs: ["/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyHeadphones.build/sources"]
+    description: "Write auxiliary file /Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyHeadphones.build/sources"
+
+  "/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/swift-version--FE76C4972A19952.txt":
+    tool: write-auxiliary-file
+    inputs: ["<swift-get-version>","/Applications/Xcode-26.2.0.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"]
+    outputs: ["/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/swift-version--FE76C4972A19952.txt"]
+    always-out-of-date: "true"
+    description: "Write auxiliary file /Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/swift-version--FE76C4972A19952.txt"
+
+  "<SonyANCControl-arm64-apple-macosx26.0-debug.exe>":
+    tool: phony
+    inputs: ["<SonyANCControl-arm64-apple-macosx26.0-debug.exe-CodeSigning>"]
+    outputs: ["<SonyANCControl-arm64-apple-macosx26.0-debug.exe>"]
+
+  "<SonyANCControl-arm64-apple-macosx26.0-debug.module>":
+    tool: phony
+    inputs: ["/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl.build/main.swift.o","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/Modules/SonyANCControl.swiftmodule"]
+    outputs: ["<SonyANCControl-arm64-apple-macosx26.0-debug.module>"]
+
+  "<SonyHeadphones-arm64-apple-macosx26.0-debug.module>":
+    tool: phony
+    inputs: ["/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyHeadphones.build/BluetoothManager.swift.o","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyHeadphones.build/SonyProtocol.swift.o","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/Modules/SonyHeadphones.swiftmodule"]
+    outputs: ["<SonyHeadphones-arm64-apple-macosx26.0-debug.module>"]
+
+  "C.SonyANCControl-arm64-apple-macosx26.0-debug.exe":
+    tool: shell
+    inputs: ["/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl.build/main.swift.o","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyHeadphones.build/BluetoothManager.swift.o","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyHeadphones.build/SonyProtocol.swift.o","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl.product/Objects.LinkFileList"]
+    outputs: ["/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl"]
+    description: "Linking ./.build/arm64-apple-macosx/debug/SonyANCControl"
+    args: ["/Applications/Xcode-26.2.0.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-L","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug","-o","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl","-module-name","SonyANCControl","-Xlinker","-no_warn_duplicate_libraries","-emit-executable","-Xlinker","-alias","-Xlinker","_SonyANCControl_main","-Xlinker","_main","-Xlinker","-rpath","-Xlinker","@loader_path","@/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl.product/Objects.LinkFileList","-Xlinker","-rpath","-Xlinker","/Applications/Xcode-26.2.0.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-6.2/macosx","-target","arm64-apple-macosx13.0","-framework","IOBluetooth","-Xlinker","-add_ast_path","-Xlinker","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/Modules/SonyANCControl.swiftmodule","-Xlinker","-add_ast_path","-Xlinker","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/Modules/SonyHeadphones.swiftmodule","-plugin-path","/Applications/Xcode-26.2.0.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing","-sdk","/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk","-F","/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-F","/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-I","/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g"]
+
+  "C.SonyANCControl-arm64-apple-macosx26.0-debug.exe-entitlements":
+    tool: shell
+    inputs: ["/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl-entitlement.plist"]
+    outputs: ["<SonyANCControl-arm64-apple-macosx26.0-debug.exe-CodeSigning>"]
+    description: "Applying debug entitlements to ./.build/arm64-apple-macosx/debug/SonyANCControl"
+    args: ["codesign","--force","--sign","-","--entitlements","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl-entitlement.plist","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl"]
+
+  "C.SonyANCControl-arm64-apple-macosx26.0-debug.module":
+    tool: shell
+    inputs: ["/Users/mustafa/Development/shouldertap/SonyANCControl/Sources/SonyANCControl/main.swift","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/swift-version--FE76C4972A19952.txt","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/Modules/SonyHeadphones.swiftmodule","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl.build/sources"]
+    outputs: ["/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl.build/main.swift.o","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/Modules/SonyANCControl.swiftmodule"]
+    description: "Compiling Swift Module 'SonyANCControl' (1 sources)"
+    args: ["/Applications/Xcode-26.2.0.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-module-name","SonyANCControl","-emit-dependencies","-emit-module","-emit-module-path","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/Modules/SonyANCControl.swiftmodule","-output-file-map","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl.build/output-file-map.json","-incremental","-c","@/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl.build/sources","-I","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/Modules","-target","arm64-apple-macosx13.0","-incremental","-enable-batch-mode","-serialize-diagnostics","-index-store-path","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/index/store","-Onone","-enable-testing","-j14","-DSWIFT_PACKAGE","-DDEBUG","-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE","-module-cache-path","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/ModuleCache","-parseable-output","-Xfrontend","-entry-point-function-name","-Xfrontend","SonyANCControl_main","-swift-version","5","-plugin-path","/Applications/Xcode-26.2.0.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing","-sdk","/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk","-F","/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-F","/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-I","/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g","-Xcc","-isysroot","-Xcc","/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk","-Xcc","-F","-Xcc","/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-Xcc","-F","-Xcc","/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-Xcc","-fPIC","-Xcc","-g","-package-name","sonyanccontrol"]
+
+  "C.SonyHeadphones-arm64-apple-macosx26.0-debug.module":
+    tool: shell
+    inputs: ["/Users/mustafa/Development/shouldertap/SonyANCControl/Sources/SonyHeadphones/BluetoothManager.swift","/Users/mustafa/Development/shouldertap/SonyANCControl/Sources/SonyHeadphones/SonyProtocol.swift","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/swift-version--FE76C4972A19952.txt","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyHeadphones.build/sources"]
+    outputs: ["/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyHeadphones.build/BluetoothManager.swift.o","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyHeadphones.build/SonyProtocol.swift.o","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/Modules/SonyHeadphones.swiftmodule"]
+    description: "Compiling Swift Module 'SonyHeadphones' (2 sources)"
+    args: ["/Applications/Xcode-26.2.0.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-module-name","SonyHeadphones","-emit-dependencies","-emit-module","-emit-module-path","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/Modules/SonyHeadphones.swiftmodule","-output-file-map","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyHeadphones.build/output-file-map.json","-parse-as-library","-incremental","-c","@/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyHeadphones.build/sources","-I","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/Modules","-target","arm64-apple-macosx13.0","-incremental","-enable-batch-mode","-serialize-diagnostics","-index-store-path","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/index/store","-Onone","-enable-testing","-j14","-DSWIFT_PACKAGE","-DDEBUG","-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE","-module-cache-path","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/ModuleCache","-parseable-output","-parse-as-library","-emit-objc-header","-emit-objc-header-path","/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyHeadphones.build/include/SonyHeadphones-Swift.h","-swift-version","5","-plugin-path","/Applications/Xcode-26.2.0.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing","-sdk","/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk","-F","/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-F","/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-I","/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g","-Xcc","-isysroot","-Xcc","/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk","-Xcc","-F","-Xcc","/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-Xcc","-F","-Xcc","/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-Xcc","-fPIC","-Xcc","-g","-package-name","sonyanccontrol"]
+
+  "PackageStructure":
+    tool: package-structure-tool
+    inputs: ["/Users/mustafa/Development/shouldertap/SonyANCControl/Sources/SonyANCControl/","/Users/mustafa/Development/shouldertap/SonyANCControl/Sources/SonyHeadphones/","/Users/mustafa/Development/shouldertap/SonyANCControl/Package.swift","/Users/mustafa/Development/shouldertap/SonyANCControl/Package.resolved"]
+    outputs: ["<PackageStructure>"]
+    description: "Planning build"
+    allow-missing-inputs: true
+

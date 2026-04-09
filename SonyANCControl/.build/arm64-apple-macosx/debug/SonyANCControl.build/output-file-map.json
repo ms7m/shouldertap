@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl.build/master.swiftdeps"
+  },
+  "/Users/mustafa/Development/shouldertap/SonyANCControl/Sources/SonyANCControl/main.swift": {
+    "dependencies": "/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl.build/main.d",
+    "object": "/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl.build/main.swift.o",
+    "swiftmodule": "/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl.build/main~partial.swiftmodule",
+    "swift-dependencies": "/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl.build/main.swiftdeps",
+    "diagnostics": "/Users/mustafa/Development/shouldertap/SonyANCControl/.build/arm64-apple-macosx/debug/SonyANCControl.build/main.dia"
+  }
+}
